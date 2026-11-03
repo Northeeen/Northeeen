@@ -3,13 +3,13 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com/?font=Segoe+UI&weight=700&size=24&pause=1200&color=9333EA&center=true&vCenter=true&width=720&lines=Je+cherche+un+stage+en+d%C3%A9veloppement+%F0%9F%8E%AF;Du+12+avril+au+4+juin+2027+(8+semaines+min.)+%F0%9F%93%85;%C3%80+Rennes+et+autour+%F0%9F%93%8D;Motiv%C3%A9%2C+curieux+et+pr%C3%AAt+%C3%A0+apprendre+%F0%9F%9A%80" alt="Je cherche un stage en développement">
+  <img src="https://readme-typing-svg.demolab.com/?font=Segoe+UI&weight=700&size=24&pause=1200&color=9333EA&center=true&vCenter=true&width=720&lines=Je+cherche+un+stage+en+d%C3%A9veloppement+%F0%9F%8E%AF;D%C3%A8s+le+12+avril+2027+(8+%C3%A0+12+semaines)+%F0%9F%93%85;%C3%80+Rennes+et+autour+%F0%9F%93%8D;Motiv%C3%A9%2C+curieux+et+pr%C3%AAt+%C3%A0+apprendre+%F0%9F%9A%80" alt="Je cherche un stage en développement">
 </p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/📍_Rennes-4f46e5?style=for-the-badge" alt="Rennes">
   <img src="https://img.shields.io/badge/🎓_BUT_Info_·_IUT_Laval-9333ea?style=for-the-badge" alt="BUT Informatique">
-  <img src="https://img.shields.io/badge/📅_12_avril_→_4_juin_2027-ec4899?style=for-the-badge" alt="Dates du stage">
+  <img src="https://img.shields.io/badge/📅_dès_le_12_avril_2027_·_8_à_12_sem.-ec4899?style=for-the-badge" alt="Dates du stage">
   <a href="mailto:ensar.pala.etu@univ-lemans.fr"><img src="https://img.shields.io/badge/📫_Me_contacter-f59e0b?style=for-the-badge" alt="Contact"></a>
 </p>
 
@@ -25,8 +25,8 @@
 
 <table>
 <tr>
-<td align="center" width="25%">📅<br><b>Quand ?</b><br>du 12 avril<br>au 4 juin 2027</td>
-<td align="center" width="25%">⏱️<br><b>Durée</b><br>8 semaines<br>minimum</td>
+<td align="center" width="25%">📅<br><b>Quand ?</b><br>à partir du<br>12 avril 2027</td>
+<td align="center" width="25%">⏱️<br><b>Durée</b><br>8 à 12 semaines<br>(prolongeable)</td>
 <td align="center" width="25%">📍<br><b>Où ?</b><br>Rennes<br>et autour</td>
 <td align="center" width="25%">💻<br><b>Quoi ?</b><br>développement<br>web, logiciel, mobile</td>
 </tr>
