@@ -8,9 +8,9 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/📍_Rennes-4f46e5?style=for-the-badge" alt="Rennes">
-  <img src="https://img.shields.io/badge/🎓_BUT_Info_·_IUT_Laval-9333ea?style=for-the-badge" alt="BUT Informatique">
+  <img src="https://img.shields.io/badge/🎓_BUT_Info-9333ea?style=for-the-badge" alt="BUT Informatique">
   <img src="https://img.shields.io/badge/📅_dès_le_12_avril_2027_·_8_à_12_sem.-ec4899?style=for-the-badge" alt="Dates du stage">
-  <a href="mailto:ensar.pala.etu@univ-lemans.fr"><img src="https://img.shields.io/badge/📫_Me_contacter-f59e0b?style=for-the-badge" alt="Contact"></a>
+  <a href="mailto:palaensar9@gmail.com"><img src="https://img.shields.io/badge/📫_Me_contacter-f59e0b?style=for-the-badge" alt="Contact"></a>
 </p>
 
 <p align="center">
@@ -32,9 +32,9 @@
 </tr>
 </table>
 
-Étudiant en **2e année de BUT Informatique** à l'IUT de Laval, je veux rejoindre une équipe pour apprendre sur de vrais projets et être utile dès le premier jour.
+Étudiant en **2e année de BUT Informatique**, je veux rejoindre une équipe pour apprendre sur de vrais projets et être utile dès le premier jour.
 
-📫 Écris-moi : **ensar.pala.etu@univ-lemans.fr**
+📫 Écris-moi : **palaensar9@gmail.com**
 
 ## 💪 Ce que je sais faire
 
